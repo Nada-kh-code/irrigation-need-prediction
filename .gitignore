@@ -1,0 +1,19 @@
+# Data
+data/*.csv
+!data/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Outputs
+submission_ensemble.csv
+submission_best.csv
+
+# OS
+.DS_Store
